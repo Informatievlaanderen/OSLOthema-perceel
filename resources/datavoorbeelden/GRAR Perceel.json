@@ -4,6 +4,7 @@
     "data": {
         "@type": "KadastraalPlanperceel",
         "@id": "https://data.vlaanderen.be/id/perceel/11001B0001-00S000",
+        "objectId":"11001B0001-00S000",
         "identificator":[ {
             "@type": "Identificator",
             "gestructureerdeIdentificator": {
@@ -30,6 +31,7 @@
         },
     "toegekendAdres":[
         {"@type": "Adres",
+        "objectId":"200001",
         "@id": "https://data.vlaanderen.be/id/adres/200001",
          "detail": "https://api.basisregisters.vlaanderen.be/v2/adressen/200001"}
     ]
